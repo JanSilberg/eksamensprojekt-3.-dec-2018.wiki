@@ -24,9 +24,34 @@ Closed
 **Sprint 3**
 
 ```diff
-- 0% completed
++ 100% completed
 ```
 
 Open
 
-[Milestone Sprint 3](https://github.com/JanSilberg/eksamensprojekt-3.-dec-2018/milestone/3)
+[Milestone Sprint 3](https://github.com/JanSilberg/eksamensprojekt-3.-dec-2018/milestone/3?closed=1)
+
+
+# 10. december
+**Sprint 4**
+
+```diff
++ 100% completed
+```
+
+closed
+
+[Milestone Sprint 4](https://github.com/JanSilberg/eksamensprojekt-3.-dec-2018/milestone/4?closed=1)
+
+
+
+# 12. december
+**Sprint 5**
+
+```diff
+- 0% completed
+```
+
+open
+
+[Milestone Sprint 5](https://github.com/JanSilberg/eksamensprojekt-3.-dec-2018/milestone/6?closed=1)
